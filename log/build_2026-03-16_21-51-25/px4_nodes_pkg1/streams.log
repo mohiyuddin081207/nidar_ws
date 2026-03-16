@@ -1,0 +1,37 @@
+[1.081s] Invoking command in '/home/mohiyuddin/nidar_ws/src/px4_nodes_pkg1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/px4_nodes_pkg1 build --build-base /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build install --record /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/install.log --single-version-externally-managed install_data
+[1.387s] running egg_info
+[1.391s] creating ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info
+[1.408s] writing ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/PKG-INFO
+[1.408s] writing dependency_links to ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/dependency_links.txt
+[1.408s] writing entry points to ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/entry_points.txt
+[1.408s] writing requirements to ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/requires.txt
+[1.409s] writing top-level names to ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/top_level.txt
+[1.409s] writing manifest file '../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/SOURCES.txt'
+[1.457s] reading manifest file '../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/SOURCES.txt'
+[1.457s] writing manifest file '../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/SOURCES.txt'
+[1.458s] running build
+[1.458s] running build_py
+[1.458s] creating /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build
+[1.458s] creating /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib
+[1.458s] creating /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1
+[1.458s] copying px4_nodes_pkg1/__init__.py -> /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1
+[1.458s] copying px4_nodes_pkg1/px4_controller.py -> /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1
+[1.458s] running install
+[1.466s] running install_lib
+[1.487s] creating /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1
+[1.487s] copying /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1/__init__.py -> /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1
+[1.488s] copying /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1/px4_controller.py -> /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1
+[1.488s] byte-compiling /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1/__init__.py to __init__.cpython-312.pyc
+[1.488s] byte-compiling /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1/px4_controller.py to px4_controller.cpython-312.pyc
+[1.490s] running install_data
+[1.490s] creating /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/ament_index
+[1.490s] creating /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/ament_index/resource_index
+[1.490s] creating /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/ament_index/resource_index/packages
+[1.490s] copying resource/px4_nodes_pkg1 -> /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/ament_index/resource_index/packages
+[1.490s] copying package.xml -> /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/px4_nodes_pkg1
+[1.490s] running install_egg_info
+[1.514s] Copying ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info to /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1-0.0.0-py3.12.egg-info
+[1.515s] running install_scripts
+[1.659s] Installing px4_control_node script to /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/px4_nodes_pkg1
+[1.660s] writing list of installed files to '/home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/install.log'
+[1.693s] Invoked command in '/home/mohiyuddin/nidar_ws/src/px4_nodes_pkg1' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/px4_nodes_pkg1 build --build-base /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build install --record /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/install.log --single-version-externally-managed install_data

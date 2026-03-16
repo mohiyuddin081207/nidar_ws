@@ -1,0 +1,2 @@
+[console_scripts]
+px4_control_node = px4_nodes_pkg1.px4_controller:main

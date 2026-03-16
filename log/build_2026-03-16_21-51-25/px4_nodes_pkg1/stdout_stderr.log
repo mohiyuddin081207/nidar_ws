@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info
+writing ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/PKG-INFO
+writing dependency_links to ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/dependency_links.txt
+writing entry points to ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/entry_points.txt
+writing requirements to ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/requires.txt
+writing top-level names to ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/top_level.txt
+writing manifest file '../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/SOURCES.txt'
+reading manifest file '../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/SOURCES.txt'
+writing manifest file '../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build
+creating /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib
+creating /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1
+copying px4_nodes_pkg1/__init__.py -> /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1
+copying px4_nodes_pkg1/px4_controller.py -> /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1
+running install
+running install_lib
+creating /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1
+copying /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1/__init__.py -> /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1
+copying /home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/build/lib/px4_nodes_pkg1/px4_controller.py -> /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1
+byte-compiling /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1/px4_controller.py to px4_controller.cpython-312.pyc
+running install_data
+creating /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/ament_index
+creating /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/ament_index/resource_index
+creating /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/ament_index/resource_index/packages
+copying resource/px4_nodes_pkg1 -> /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/ament_index/resource_index/packages
+copying package.xml -> /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/share/px4_nodes_pkg1
+running install_egg_info
+Copying ../../build/px4_nodes_pkg1/px4_nodes_pkg1.egg-info to /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/python3.12/site-packages/px4_nodes_pkg1-0.0.0-py3.12.egg-info
+running install_scripts
+Installing px4_control_node script to /home/mohiyuddin/nidar_ws/install/px4_nodes_pkg1/lib/px4_nodes_pkg1
+writing list of installed files to '/home/mohiyuddin/nidar_ws/build/px4_nodes_pkg1/install.log'

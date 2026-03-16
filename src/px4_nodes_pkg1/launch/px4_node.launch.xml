@@ -1,0 +1,3 @@
+<launch>
+
+<node pkg="px4_nodes_pkg1" exec="px4_control_node"</launch>
